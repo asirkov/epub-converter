@@ -44,3 +44,7 @@ htmlcov/
 # Output
 *.epub
 output/
+
+# PyInstaller
+*.spec
+*.iconset/

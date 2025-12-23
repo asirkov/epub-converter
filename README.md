@@ -11,6 +11,10 @@
 - Кросплатформний GUI (Windows, macOS, Linux)
 - Підтримка українських та англійських назв файлів
 
+## Скріншот
+
+![CBZ to EPUB Converter](assets/screenshot.png)
+
 ## Формат назв файлів
 
 Конвертер очікує файли у такому форматі:
@@ -32,29 +36,36 @@
 
 ## Встановлення
 
-### З uv (рекомендовано)
+### Готовий додаток (macOS)
+
+1. Завантажте `CBZ to EPUB Converter.app` з [Releases](https://github.com/asirkov/epub-converter/releases)
+2. Перемістіть у папку Applications
+3. Запустіть!
+
+### З вихідного коду
+
+#### З uv (рекомендовано)
 
 ```sh
 uv pip install -e .
-```
-
-### З pip
-
-```sh
-pip install -e .
-```
-
-## Використання
-
-```sh
 epub-converter
 ```
 
-Або напряму:
+#### З pip
 
 ```sh
-python -m epub_converter.main
+pip install -e .
+epub-converter
 ```
+
+## Збірка macOS додатку
+
+```sh
+uv pip install pyinstaller
+pyinstaller build_app.spec --noconfirm
+```
+
+Готовий `.app` буде у папці `dist/`.
 
 ## Розробка
 
@@ -76,3 +87,7 @@ pytest
 - PySide6 (Qt для GUI)
 - ebooklib (генерація EPUB)
 - Pillow (обробка зображень)
+
+## Ліцензія
+
+MIT
